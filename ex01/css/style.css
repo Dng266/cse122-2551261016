@@ -1,0 +1,41 @@
+.khung-tho {
+    width:640px;
+    background-color:#FFFDE7;
+    border-width:1px;
+    border-style:solid;
+    border-color:#9E9E9E;
+    padding:24px;
+    text-align:center;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+h1{
+    color:#D40000;
+    background-color:#FFD9E6;
+    font-size:26px;
+    padding:6px 0;
+    margin:0 0 20 px;
+    font-weight:bold;
+}
+
+.kho-xanh{
+    color:#0033CC;
+    line-height:1.7;
+    font-style:italic;
+}
+
+.kho-do{
+    color:#D40000;
+    line-height:1.7;
+    font-style:italic;
+}
+
+hr{
+    width:55%;
+    color:#0033CC;
+}
