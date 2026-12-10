@@ -15,6 +15,10 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Trang bài viết giới thiệu Di sản thiên nhiên thế giới Vịnh Hạ Long với nền biển chuyển sắc, khung bài viết trắng bo góc, hộp dẫn nhập (Sapo) xanh đậm nổi bật, chữ cái đầu mỗi đoạn thân bài phóng to kiểu Drop Cap và hình ảnh Vịnh Hạ Long chèn nổi bên phải.
 - **Kỹ thuật sử dụng:** Nền chuyển sắc `linear-gradient`, phần tử giả `::first-letter` tạo Drop Cap, hộp Sapo nổi bật, ảnh chèn nổi `float: right`, biến CSS (`:root`) và thích ứng màn hình nhỏ (`@media`).
 
+### 4. Bài 04: Trang giới thiệu thành phố Đà Nẵng (`ex04/`)
+- **Mô tả ngắn:** Trang giới thiệu Đà Nẵng – Thành phố đáng sống với tiêu đề chính 2 dòng in hoa, ảnh banner toàn cảnh sông Hàn, thanh tiêu đề phụ căn lề phải nổi bật trên nền xanh da trời đậm (`#1565C0`) và chữ cái đầu mỗi đoạn văn phóng to màu đỏ (`#C62828`).
+- **Kỹ thuật sử dụng:** Tiêu đề 2 dòng dùng `<h1>` kết hợp `<span>` (`display: block`), ảnh banner `object-fit: cover`, phần tử giả `::first-letter` tạo Drop Cap màu đỏ, biến CSS (`:root`) và thích ứng màn hình nhỏ (`@media`).
+
 ## Cấu trúc thư mục
 ```text
 cse122-2551261016/
@@ -33,12 +37,19 @@ cse122-2551261016/
 │   └── images/
 │       ├── greatwall.jpg
 │       └── preview.png
-└── ex03/
+├── ex03/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── vinh-ha-long.jpg
+│       └── preview.png
+└── ex04/
     ├── index.html
     ├── css/
     │   └── style.css
     └── images/
-        ├── vinh-ha-long.jpg
+        ├── da-nang.jpg
         └── preview.png
 ```
 
@@ -57,6 +68,9 @@ cse122-2551261016/
 
 ### Giao diện Bài 03 — Trang giới thiệu Di sản Vịnh Hạ Long
 ![Demo Bài 03 - Trang giới thiệu Di sản Vịnh Hạ Long](ex03/images/preview.png)
+
+### Giao diện Bài 04 — Trang giới thiệu thành phố Đà Nẵng
+![Demo Bài 04 - Trang giới thiệu thành phố Đà Nẵng](ex04/images/preview.png)
 
 ## Tác giả
 - **Họ và tên:** Nguyễn Minh Dương
