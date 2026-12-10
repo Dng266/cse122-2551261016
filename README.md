@@ -11,6 +11,10 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Trang banner quảng cáo hành trình du lịch khám phá Trung Hoa (Vạn Lý Trường Thành, Thập Tam Lăng, Cung Điện Mùa Hè, Thiên An Môn, Cố Cung, Thượng Hải và Hàng Châu) với nền vàng mù tạt chuyển sắc, chữ trắng đổ bóng và hình ảnh Vạn Lý Trường Thành bố trí nổi bên phải đoạn văn.
 - **Kỹ thuật sử dụng:** Nền chuyển sắc `linear-gradient`, đổ bóng chữ `text-shadow`, căn đều hai lề `text-align: justify`, bố cục ảnh chèn nổi `float: right` và thích ứng thiết bị di động (`@media`).
 
+### 3. Bài 03: Trang giới thiệu Di sản Vịnh Hạ Long (`ex03/`)
+- **Mô tả ngắn:** Trang bài viết giới thiệu Di sản thiên nhiên thế giới Vịnh Hạ Long với nền biển chuyển sắc, khung bài viết trắng bo góc, hộp dẫn nhập (Sapo) xanh đậm nổi bật, chữ cái đầu mỗi đoạn thân bài phóng to kiểu Drop Cap và hình ảnh Vịnh Hạ Long chèn nổi bên phải.
+- **Kỹ thuật sử dụng:** Nền chuyển sắc `linear-gradient`, phần tử giả `::first-letter` tạo Drop Cap, hộp Sapo nổi bật, ảnh chèn nổi `float: right`, biến CSS (`:root`) và thích ứng màn hình nhỏ (`@media`).
+
 ## Cấu trúc thư mục
 ```text
 cse122-2551261016/
@@ -22,12 +26,19 @@ cse122-2551261016/
 │   │   └── style.css
 │   └── images/
 │       └── preview.png
-└── ex02/
+├── ex02/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── greatwall.jpg
+│       └── preview.png
+└── ex03/
     ├── index.html
     ├── css/
     │   └── style.css
     └── images/
-        ├── greatwall.jpg
+        ├── vinh-ha-long.jpg
         └── preview.png
 ```
 
@@ -43,6 +54,9 @@ cse122-2551261016/
 
 ### Giao diện Bài 02 — Quảng cáo tour “Hành trình Trung Hoa”
 ![Demo Bài 02 - Quảng cáo tour Hành trình Trung Hoa](ex02/images/preview.png)
+
+### Giao diện Bài 03 — Trang giới thiệu Di sản Vịnh Hạ Long
+![Demo Bài 03 - Trang giới thiệu Di sản Vịnh Hạ Long](ex03/images/preview.png)
 
 ## Tác giả
 - **Họ và tên:** Nguyễn Minh Dương
