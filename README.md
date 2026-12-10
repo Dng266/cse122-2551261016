@@ -1,0 +1,51 @@
+# Bài tập thực hành môn CSE122 - Phát triển Web
+
+## Giới thiệu
+Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học **CSE122** được xây dựng bằng HTML5 ngữ nghĩa và CSS3 chuẩn hiện đại.
+
+### 1. Bài 01: Trang thơ “Bốn mùa” (`ex01/`)
+- **Mô tả ngắn:** Trang web trình bày bài thơ **BỐN MÙA** gồm 3 khổ thơ (Xuân – Hạ – Thu, Đông, và vòng tuần hoàn thời gian quê hương) đặt trong khung nền vàng nhạt (`#FFFDE7`), dải tiêu đề hồng phấn (`#FFD9E6`), phân tách giữa các khổ bằng đường kẻ ngang xanh dương và phối màu chữ đan xen xanh – đỏ.
+- **Kỹ thuật sử dụng:** Thẻ ngữ nghĩa (`<article>`, `<h1>`, `<p>`, `<br>`, `<hr>`), biến CSS (`:root`), căn giữa toàn trang bằng Flexbox và thích ứng màn hình nhỏ (`@media`).
+
+### 2. Bài 02: Quảng cáo tour du lịch “Hành trình Trung Hoa” (`ex02/`)
+- **Mô tả ngắn:** Trang banner quảng cáo hành trình du lịch khám phá Trung Hoa (Vạn Lý Trường Thành, Thập Tam Lăng, Cung Điện Mùa Hè, Thiên An Môn, Cố Cung, Thượng Hải và Hàng Châu) với nền vàng mù tạt chuyển sắc, chữ trắng đổ bóng và hình ảnh Vạn Lý Trường Thành bố trí nổi bên phải đoạn văn.
+- **Kỹ thuật sử dụng:** Nền chuyển sắc `linear-gradient`, đổ bóng chữ `text-shadow`, căn đều hai lề `text-align: justify`, bố cục ảnh chèn nổi `float: right` và thích ứng thiết bị di động (`@media`).
+
+## Cấu trúc thư mục
+```text
+cse122-2551261016/
+├── .gitignore
+├── README.md
+├── ex01/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── preview.png
+└── ex02/
+    ├── index.html
+    ├── css/
+    │   └── style.css
+    └── images/
+        ├── greatwall.jpg
+        └── preview.png
+```
+
+## Cách chạy
+1. Tải dự án về máy bằng lệnh: `git clone https://github.com/Dng266/cse122-2551261016.git`
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/` hoặc `ex02/`).
+3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
+
+## Ảnh demo
+
+### Giao diện Bài 01 — Trang thơ “Bốn mùa”
+![Demo Bài 01 - Trang thơ Bốn mùa](ex01/images/preview.png)
+
+### Giao diện Bài 02 — Quảng cáo tour “Hành trình Trung Hoa”
+![Demo Bài 02 - Quảng cáo tour Hành trình Trung Hoa](ex02/images/preview.png)
+
+## Tác giả
+- **Họ và tên:** Nguyễn Minh Dương
+- **Mã sinh viên:** 2551261016
+- **Lớp:** 67TTNT1 — Khoa Công nghệ thông tin, Trường Đại học Thủy lợi
+- **GitHub:** [@Dng266](https://github.com/Dng266)
