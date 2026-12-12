@@ -19,6 +19,10 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Trang giới thiệu Đà Nẵng – Thành phố đáng sống với tiêu đề chính 2 dòng in hoa, ảnh banner toàn cảnh sông Hàn, thanh tiêu đề phụ căn lề phải nổi bật trên nền xanh da trời đậm (`#1565C0`) và chữ cái đầu mỗi đoạn văn phóng to màu đỏ (`#C62828`).
 - **Kỹ thuật sử dụng:** Tiêu đề 2 dòng dùng `<h1>` kết hợp `<span>` (`display: block`), ảnh banner `object-fit: cover`, phần tử giả `::first-letter` tạo Drop Cap màu đỏ, biến CSS (`:root`) và thích ứng màn hình nhỏ (`@media`).
 
+### 5. Bài 05: Trang giới thiệu Công ty Hoa tươi Nhân Ái (`ex05/`)
+- **Mô tả ngắn:** Trang giới thiệu thông tin doanh nghiệp và liên hệ của Công ty Hoa tươi Nhân Ái với bố cục 2 cột (cột trái hiển thị ảnh hoa hồng, cột phải trình bày các mục giới thiệu, liên hệ và dòng bản quyền).
+- **Kỹ thuật sử dụng:** Bố cục lưới 2 cột bằng CSS Grid (`grid-template-columns: 220px 1fr`), danh sách không thứ tự `<ul>` kết hợp ký hiệu đầu dòng vuông (`list-style-type: square`) và tròn rỗng (`list-style-type: circle`), biến CSS (`:root`) và thích ứng màn hình nhỏ (`@media`).
+
 ## Cấu trúc thư mục
 ```text
 cse122-2551261016/
@@ -44,18 +48,25 @@ cse122-2551261016/
 │   └── images/
 │       ├── vinh-ha-long.jpg
 │       └── preview.png
-└── ex04/
+├── ex04/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── da-nang.jpg
+│       └── preview.png
+└── ex05/
     ├── index.html
     ├── css/
     │   └── style.css
     └── images/
-        ├── da-nang.jpg
+        ├── Rose.gif
         └── preview.png
 ```
 
 ## Cách chạy
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/Dng266/cse122-2551261016.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/` hoặc `ex02/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/`, `ex02/`, `ex03/`, `ex04/` hoặc `ex05/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
@@ -71,6 +82,9 @@ cse122-2551261016/
 
 ### Giao diện Bài 04 — Trang giới thiệu thành phố Đà Nẵng
 ![Demo Bài 04 - Trang giới thiệu thành phố Đà Nẵng](ex04/images/preview.png)
+
+### Giao diện Bài 05 — Trang giới thiệu Công ty Hoa tươi Nhân Ái
+![Demo Bài 05 - Trang giới thiệu Công ty Hoa tươi Nhân Ái](ex05/images/preview.png)
 
 ## Tác giả
 - **Họ và tên:** Nguyễn Minh Dương
