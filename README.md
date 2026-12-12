@@ -23,6 +23,10 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Trang giới thiệu thông tin doanh nghiệp và liên hệ của Công ty Hoa tươi Nhân Ái với bố cục 2 cột (cột trái hiển thị ảnh hoa hồng, cột phải trình bày các mục giới thiệu, liên hệ và dòng bản quyền).
 - **Kỹ thuật sử dụng:** Bố cục lưới 2 cột bằng CSS Grid (`grid-template-columns: 220px 1fr`), danh sách không thứ tự `<ul>` kết hợp ký hiệu đầu dòng vuông (`list-style-type: square`) và tròn rỗng (`list-style-type: circle`), biến CSS (`:root`) và thích ứng màn hình nhỏ (`@media`).
 
+### 6. Bài 06: Bảng danh sách “Các món ngon Hà Nội” (`ex06/`)
+- **Mô tả ngắn:** Trang liệt kê 8 món ăn đặc sản Hà Nội trên nền kem ấm (`#FAF3E0`) với bố cục 2 cột gồm hình ảnh minh họa bên trái và bảng danh sách 2 cột (STT, Tên món ăn) tô màu dòng chẵn/lẻ xen kẽ bên phải.
+- **Kỹ thuật sử dụng:** Bảng dữ liệu ngữ nghĩa (`<table>`, `<thead>`, `<tbody>`, `<tr>`, `<th>`, `<td>`), gộp đường viền `border-collapse: collapse`, bộ chọn giả `nth-child(even)` / `nth-child(odd)`, bố cục CSS Grid 2 cột và thích ứng màn hình nhỏ (`@media`).
+
 ## Cấu trúc thư mục
 ```text
 cse122-2551261016/
@@ -55,18 +59,25 @@ cse122-2551261016/
 │   └── images/
 │       ├── da-nang.jpg
 │       └── preview.png
-└── ex05/
+├── ex05/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── Rose.gif
+│       └── preview.png
+└── ex06/
     ├── index.html
     ├── css/
     │   └── style.css
     └── images/
-        ├── Rose.gif
+        ├── Bat.gif
         └── preview.png
 ```
 
 ## Cách chạy
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/Dng266/cse122-2551261016.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/`, `ex02/`, `ex03/`, `ex04/` hoặc `ex05/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/`, `ex02/`, `ex03/`, `ex04/`, `ex05/` hoặc `ex06/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
@@ -85,6 +96,9 @@ cse122-2551261016/
 
 ### Giao diện Bài 05 — Trang giới thiệu Công ty Hoa tươi Nhân Ái
 ![Demo Bài 05 - Trang giới thiệu Công ty Hoa tươi Nhân Ái](ex05/images/preview.png)
+
+### Giao diện Bài 06 — Bảng danh sách “Các món ngon Hà Nội”
+![Demo Bài 06 - Bảng danh sách Các món ngon Hà Nội](ex06/images/preview.png)
 
 ## Tác giả
 - **Họ và tên:** Nguyễn Minh Dương
