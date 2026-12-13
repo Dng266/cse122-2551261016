@@ -27,6 +27,10 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Trang liệt kê 8 món ăn đặc sản Hà Nội trên nền kem ấm (`#FAF3E0`) với bố cục 2 cột gồm hình ảnh minh họa bên trái và bảng danh sách 2 cột (STT, Tên món ăn) tô màu dòng chẵn/lẻ xen kẽ bên phải.
 - **Kỹ thuật sử dụng:** Bảng dữ liệu ngữ nghĩa (`<table>`, `<thead>`, `<tbody>`, `<tr>`, `<th>`, `<td>`), gộp đường viền `border-collapse: collapse`, bộ chọn giả `nth-child(even)` / `nth-child(odd)`, bố cục CSS Grid 2 cột và thích ứng màn hình nhỏ (`@media`).
 
+### 7. Bài 07: Trang chương trình khuyến mãi dầu gội Double Rich (`ex07/`)
+- **Mô tả ngắn:** Trang giới thiệu chương trình khuyến mãi dầu gội Double Rich với dải băng tiêu đề kép đỏ – hồng nhạt, phần thân chia 2 cột ngăn cách bằng đường kẻ dọc ở giữa, kết hợp ảnh sản phẩm nổi ở góc phải cột trái.
+- **Kỹ thuật sử dụng:** Dải tiêu đề kép (`<header>` và `.dai-phu`), bố cục 3 cột CSS Grid (`1fr 1px 1fr`) tạo đường kẻ dọc phân cách, ảnh chèn nổi `float: right`, biến CSS (`:root`) và thích ứng màn hình nhỏ (`@media`).
+
 ## Cấu trúc thư mục
 ```text
 cse122-2551261016/
@@ -66,18 +70,25 @@ cse122-2551261016/
 │   └── images/
 │       ├── Rose.gif
 │       └── preview.png
-└── ex06/
+├── ex06/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── Bat.gif
+│       └── preview.png
+└── ex07/
     ├── index.html
     ├── css/
     │   └── style.css
     └── images/
-        ├── Bat.gif
+        ├── DoubleRich.jpg
         └── preview.png
 ```
 
 ## Cách chạy
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/Dng266/cse122-2551261016.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/`, `ex02/`, `ex03/`, `ex04/`, `ex05/` hoặc `ex06/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex07/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
@@ -99,6 +110,9 @@ cse122-2551261016/
 
 ### Giao diện Bài 06 — Bảng danh sách “Các món ngon Hà Nội”
 ![Demo Bài 06 - Bảng danh sách Các món ngon Hà Nội](ex06/images/preview.png)
+
+### Giao diện Bài 07 — Trang chương trình khuyến mãi dầu gội Double Rich
+![Demo Bài 07 - Khuyến mãi dầu gội Double Rich](ex07/images/preview.png)
 
 ## Tác giả
 - **Họ và tên:** Nguyễn Minh Dương
