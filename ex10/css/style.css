@@ -73,3 +73,43 @@ the-form {
   margin-bottom: 16px;
 }
 
+.nhom-truong label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.nhom-truong input,
+.nhom-truong select,
+.nhom-truong textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 14.5px;
+  color: var(--color-text);
+  background-color: var(--color-white);
+  border: 1px solid var(--border-input);
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nhom-truong input:focus,
+.nhom-truong select:focus,
+.nhom-truong textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--shadow-focus);
+}
+
+.nhom-truong textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.nhom-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
