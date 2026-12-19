@@ -43,6 +43,10 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Biểu mẫu liên hệ khách hàng đặt trong khung bo góc `660px` với header xanh cổ vịt đậm (`#0f766e`), 2 hàng đầu dạng lưới 2 cột (Họ và tên, Email, Số điện thoại, Chủ đề), ô Nội dung nhiều dòng, hộp kiểm đồng ý nhận email và cặp nút Gửi liên hệ / Nhập lại.
 - **Kỹ thuật sử dụng:** HTML5 Form (`<form>`, `<label for>`, `<input>`, `<select>`, `<textarea>`, `<button>`), CSS Grid (`1fr 1fr`), biến CSS (`:root`), trạng thái `:focus` và Responsive (`@media`).
 
+### 11. Bài 11: Thư viện ảnh danh thắng Việt Nam (`ex11/`)
+- **Mô tả ngắn:** Trang thư viện ảnh trên nền giao diện tối hiện đại (`#0f172a`) trình bày bộ sưu tập 6 danh thắng tiêu biểu của Việt Nam (Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc, Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha) theo lưới 3 cột × 2 hàng đồng đều.
+- **Kỹ thuật sử dụng:** Cặp thẻ ngữ nghĩa `<figure>` và `<figcaption>`, CSS Grid 3 cột (`repeat(3, 1fr)`, `gap: 18px`), đồng bộ ảnh `height: 170px; object-fit: cover; display: block;`, biến CSS (`:root`), trạng thái `:focus-within` / `:focus-visible` và Responsive (`@media`).
+
 ## Cấu trúc thư mục
 ```text
 cse122-2551261016/
@@ -120,18 +124,31 @@ cse122-2551261016/
 │   │   └── style.css
 │   └── images/
 │       └── preview.png
-└── ex10/
+├── ex10/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── preview.png
+└── ex11/
     ├── README.md
     ├── index.html
     ├── css/
     │   └── style.css
     └── images/
+        ├── 1-vinh-ha-long.jpg
+        ├── 2-son-doong.jpg
+        ├── 3-thac-ban-gioc.jpg
+        ├── 4-fansipan.jpg
+        ├── 5-mekong.jpg
+        ├── 6-phong-nha.jpg
         └── preview.png
 ```
 
 ## Cách chạy
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/Dng266/cse122-2551261016.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex10/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex11/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
@@ -172,6 +189,9 @@ cse122-2551261016/
 
 ### Giao diện Bài 10 — Trang Biểu mẫu liên hệ khách hàng (HTML5 Form)
 ![Demo Bài 10 - Biểu mẫu liên hệ khách hàng](ex10/images/preview.png)
+
+### Giao diện Bài 11 — Thư viện ảnh danh thắng Việt Nam (figure / figcaption)
+![Demo Bài 11 - Thư viện ảnh danh thắng Việt Nam](ex11/images/preview.png)
 
 ## Tác giả
 - **Họ và tên:** Nguyễn Minh Dương
