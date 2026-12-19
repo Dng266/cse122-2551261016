@@ -1,4 +1,4 @@
-root {
+:root {
   --bg-page: #eef4fb;
   --bg-card: #ffffff;
   --bg-sidebar-start: #1565c0;
@@ -32,7 +32,7 @@ body {
   max-width: 860px;
 }
 
-the-cv {
+.the-cv {
   width: 100%;
   max-width: 860px;
   background-color: var(--bg-card);
