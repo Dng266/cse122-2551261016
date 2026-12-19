@@ -33,3 +33,12 @@ body {
   width: 100%;
   max-width: 660px;
 }
+
+the-form {
+  width: 100%;
+  max-width: 660px;
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px var(--shadow-card);
+}
