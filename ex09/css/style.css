@@ -148,3 +148,29 @@ the-cv {
   gap: 10px;
 }
 
+.ds-ky-nang li {
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.ds-lien-ket {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+}
+
+.ds-lien-ket a {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+.ds-lien-ket a:hover {
+  opacity: 0.8;
+}
+
