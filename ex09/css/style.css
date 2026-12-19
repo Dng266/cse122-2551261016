@@ -31,3 +31,14 @@ body {
   width: 100%;
   max-width: 860px;
 }
+
+the-cv {
+  width: 100%;
+  max-width: 860px;
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  overflow: hidden;
+  box-shadow: 0 12px 30px var(--shadow-card);
+}
