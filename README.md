@@ -1,7 +1,7 @@
 # Bài tập thực hành môn CSE122 - Phát triển Web
 
 ## Giới thiệu
-Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học **CSE122** được xây dựng bằng HTML5 ngữ nghĩa, CSS3 chuẩn hiện đại và hỗ trợ Responsive.
+Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học **CSE122** được xây dựng bằng HTML5 ngữ nghĩa, CSS3 chuẩn hiện đại và thích ứng màn hình nhỏ (Responsive).
 
 ### 1. Bài 01: Trang thơ “Bốn mùa” (`ex01/`)
 - **Mô tả ngắn:** Trang web trình bày bài thơ **BỐN MÙA** gồm 3 khổ thơ đặt trong khung nền vàng nhạt (`#FFFDE7`), dải tiêu đề hồng phấn (`#FFD9E6`), phân tách giữa các khổ bằng đường kẻ ngang xanh dương và phối màu chữ đan xen xanh – đỏ.
@@ -38,6 +38,10 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 ### 9. Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online) (`ex09/`)
 - **Mô tả ngắn:** Trang Hồ sơ cá nhân (CV) 2 cột của sinh viên Nguyễn Văn An gồm cột trái nền xanh chuyển sắc với ảnh đại diện chữ viết tắt (**NA**) vẽ bằng CSS, thông tin liên hệ và cột phải trình bày giới thiệu, 5 thẻ kỹ năng dạng viên thuốc, học vấn và liên kết cá nhân.
 - **Kỹ thuật sử dụng:** CSS Grid 2 cột (`280px 1fr`), Flexbox, `border-radius: 50%` vẽ avatar chữ tròn, `border-radius: 999px` tạo thẻ chip kỹ năng, biến CSS (`:root`) và Responsive (`@media`).
+
+### 10. Bài 10: Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) (`ex10/`)
+- **Mô tả ngắn:** Biểu mẫu liên hệ khách hàng đặt trong khung bo góc `660px` với header xanh cổ vịt đậm (`#0f766e`), 2 hàng đầu dạng lưới 2 cột (Họ và tên, Email, Số điện thoại, Chủ đề), ô Nội dung nhiều dòng, hộp kiểm đồng ý nhận email và cặp nút Gửi liên hệ / Nhập lại.
+- **Kỹ thuật sử dụng:** HTML5 Form (`<form>`, `<label for>`, `<input>`, `<select>`, `<textarea>`, `<button>`), CSS Grid (`1fr 1fr`), biến CSS (`:root`), trạng thái `:focus` và Responsive (`@media`).
 
 ## Cấu trúc thư mục
 ```text
@@ -109,7 +113,14 @@ cse122-2551261016/
 │       ├── preview-1.png
 │       ├── preview-2.png
 │       └── preview-3.png
-└── ex09/
+├── ex09/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── preview.png
+└── ex10/
     ├── README.md
     ├── index.html
     ├── css/
@@ -120,7 +131,7 @@ cse122-2551261016/
 
 ## Cách chạy
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/Dng266/cse122-2551261016.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex09/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex10/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
@@ -157,7 +168,10 @@ cse122-2551261016/
 ![Demo Bài 08 - Phần 3](ex08/images/preview-3.png)
 
 ### Giao diện Bài 09 — Trang Hồ sơ cá nhân trực tuyến (CV Online)
-![Demo Bài 09 - Trang Hồ sơ cá nhân CV Online](ex09/images/preview.png)
+![Demo Bài 09 - CV Online](ex09/images/preview.png)
+
+### Giao diện Bài 10 — Trang Biểu mẫu liên hệ khách hàng (HTML5 Form)
+![Demo Bài 10 - Biểu mẫu liên hệ khách hàng](ex10/images/preview.png)
 
 ## Tác giả
 - **Họ và tên:** Nguyễn Minh Dương
