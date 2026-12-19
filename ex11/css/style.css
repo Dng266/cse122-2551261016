@@ -44,3 +44,10 @@ body {
   font-size: 15px;
   color: var(--color-muted);
 }
+
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
