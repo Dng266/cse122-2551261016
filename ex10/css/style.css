@@ -142,3 +142,21 @@ the-form {
   transition: background-color 0.2s ease;
 }
 
+.nut-gui {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.nut-gui:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.nut-nhap-lai {
+  background-color: var(--bg-reset);
+  color: var(--color-text);
+}
+
+.nut-nhap-lai:hover {
+  background-color: var(--bg-reset-hover);
+}
+
