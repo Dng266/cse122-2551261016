@@ -1,0 +1,18 @@
+root {
+  --bg-page: #f0f4f8;
+  --bg-card: #ffffff;
+  --color-primary: #0f766e;
+  --color-primary-hover: #0d625b;
+  --bg-reset: #e2e8f0;
+  --bg-reset-hover: #cbd5e1;
+  --border-input: #cbd5e1;
+  --color-text: #1e293b;
+  --color-muted: #64748b;
+  --color-white: #ffffff;
+  --shadow-card: rgba(15, 23, 42, 0.12);
+  --shadow-focus: rgba(15, 118, 110, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+}
