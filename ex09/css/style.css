@@ -111,3 +111,40 @@ the-cv {
   text-decoration: underline;
 }
 
+.cot-phai {
+  padding: 32px 36px;
+  background-color: var(--bg-card);
+}
+
+.muc-cv {
+  margin-bottom: 24px;
+}
+
+.muc-cv:last-child {
+  margin-bottom: 0;
+}
+
+.cot-phai h3 {
+  margin: 0 0 12px;
+  padding-bottom: 6px;
+  color: var(--color-primary);
+  font-size: 18px;
+  font-weight: bold;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.muc-cv p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.ds-ky-nang {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
