@@ -66,3 +66,10 @@ the-form {
   padding: 24px 26px;
 }
 
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
