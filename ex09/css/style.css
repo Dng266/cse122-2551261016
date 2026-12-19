@@ -64,3 +64,50 @@ the-cv {
   font-weight: bold;
   letter-spacing: 1px;
 }
+
+.ho-ten {
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.chuc-danh {
+  margin: 0 0 28px;
+  font-size: 14.5px;
+  opacity: 0.92;
+}
+
+.lien-he {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  font-size: 14.5px;
+}
+
+.lien-he li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.lien-he li:last-child {
+  margin-bottom: 0;
+}
+
+.bieu-tuong {
+  width: 18px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.lien-he a {
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+.lien-he a:hover {
+  text-decoration: underline;
+}
+
