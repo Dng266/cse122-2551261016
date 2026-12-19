@@ -174,3 +174,21 @@ the-cv {
   opacity: 0.8;
 }
 
+@media (max-width: 720px) {
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+
+  .cot-trai {
+    padding: 28px 20px;
+  }
+
+  .lien-he {
+    max-width: 260px;
+    margin: 0 auto;
+  }
+
+  .cot-phai {
+    padding: 24px 20px;
+  }
+}
