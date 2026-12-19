@@ -42,3 +42,27 @@ the-form {
   overflow: hidden;
   box-shadow: 0 12px 30px var(--shadow-card);
 }
+
+.dau-form {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding: 20px 26px;
+}
+
+.dau-form h1 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.dau-form p {
+  margin: 0;
+  font-size: 14.5px;
+  opacity: 0.92;
+  line-height: 1.5;
+}
+
+.noi-dung-form {
+  padding: 24px 26px;
+}
+
