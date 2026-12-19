@@ -134,7 +134,14 @@ cse122-2551261016/
 ![Demo Bài 07 - Khuyến mãi dầu gội Double Rich](ex07/images/preview.png)
 
 ### Giao diện Bài 08 — Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?”
-![Demo Bài 08 - Cổng thông tin Ai? Cái gì? Ở đâu?](ex08/images/preview.png)
+**Phần 1: Đầu trang, Menu và Chuyên mục Tình yêu và gia đình**
+![Demo Bài 08 - Phần 1](ex08/images/preview1.png)
+
+**Phần 2: Chuyên mục Sức khỏe và Ẩm thực**
+![Demo Bài 08 - Phần 2](ex08/images/preview2.png)
+
+**Phần 3: Chuyên mục Âm nhạc và Chân trang**
+![Demo Bài 08 - Phần 3](ex08/images/preview3.png)
 
 ## Tác giả
 - **Họ và tên:** Nguyễn Minh Dương
