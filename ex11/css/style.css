@@ -84,3 +84,16 @@ figcaption {
   color: var(--color-text);
 }
 
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.chan-trang {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
