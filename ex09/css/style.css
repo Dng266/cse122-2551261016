@@ -42,3 +42,10 @@ the-cv {
   overflow: hidden;
   box-shadow: 0 12px 30px var(--shadow-card);
 }
+
+.cot-trai {
+  background: linear-gradient(180deg, var(--bg-sidebar-start), var(--bg-sidebar-end));
+  color: var(--color-white);
+  padding: 36px 26px;
+  text-align: center;
+}
