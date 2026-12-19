@@ -1,7 +1,7 @@
 # Bài tập thực hành môn CSE122 - Phát triển Web
 
 ## Giới thiệu
-Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học **CSE122** được xây dựng bằng HTML5 ngữ nghĩa, CSS3 chuẩn hiện đại, hỗ trợ Responsive và Dark Mode.
+Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học **CSE122** được xây dựng bằng HTML5 ngữ nghĩa, CSS3 chuẩn hiện đại và hỗ trợ Responsive.
 
 ### 1. Bài 01: Trang thơ “Bốn mùa” (`ex01/`)
 - **Mô tả ngắn:** Trang web trình bày bài thơ **BỐN MÙA** gồm 3 khổ thơ đặt trong khung nền vàng nhạt (`#FFFDE7`), dải tiêu đề hồng phấn (`#FFD9E6`), phân tách giữa các khổ bằng đường kẻ ngang xanh dương và phối màu chữ đan xen xanh – đỏ.
@@ -29,11 +29,15 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 
 ### 7. Bài 07: Trang chương trình khuyến mãi dầu gội Double Rich (`ex07/`)
 - **Mô tả ngắn:** Trang giới thiệu chương trình khuyến mãi dầu gội Double Rich với dải băng tiêu đề kép đỏ – hồng nhạt, phần thân chia 2 cột ngăn cách bằng đường kẻ dọc ở giữa, kết hợp ảnh sản phẩm nổi ở góc phải cột trái.
-- **Kỹ thuật sử dụng:** Dải tiêu đề kép (`<header>` và `.dai-phu`), bố cục 3 cột CSS Grid (`1fr 1px 1fr`) tạo đường kẻ dọc phân cách, ảnh chèn nổi `float: right`, biến CSS (`:root`), Dark Mode và thích ứng màn hình nhỏ (`@media`).
+- **Kỹ thuật sử dụng:** Dải tiêu đề kép (`<header>` và `.dai-phu`), bố cục 3 cột CSS Grid (`1fr 1px 1fr`) tạo đường kẻ dọc phân cách, ảnh chèn nổi `float: right`, biến CSS (`:root`) và thích ứng màn hình nhỏ (`@media`).
 
 ### 8. Bài 08: Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?” (`ex08/`)
 - **Mô tả ngắn:** Trang cổng thông tin nhiều chuyên mục (Tình yêu và gia đình, Sức khỏe, Du lịch, Ẩm thực, Âm nhạc) với thanh điều hướng dọc bên trái, danh sách bài viết ngắn kèm ảnh minh họa bên phải và liên kết điều hướng cuộn mượt về đầu trang.
-- **Kỹ thuật sử dụng:** Bố cục Sidebar + Nội dung chính bằng CSS Grid (`210px 1fr`), liên kết neo nội bộ (`href="#..."`), cuộn mượt `scroll-behavior: smooth`, biến CSS (`:root`), Dark Mode và Responsive (`@media`).
+- **Kỹ thuật sử dụng:** Bố cục Sidebar + Nội dung chính bằng CSS Grid (`210px 1fr`), liên kết neo nội bộ (`href="#..."`), cuộn mượt `scroll-behavior: smooth`, biến CSS (`:root`) và Responsive (`@media`).
+
+### 9. Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online) (`ex09/`)
+- **Mô tả ngắn:** Trang Hồ sơ cá nhân (CV) 2 cột của sinh viên Nguyễn Văn An gồm cột trái nền xanh chuyển sắc với ảnh đại diện chữ viết tắt (**NA**) vẽ bằng CSS, thông tin liên hệ và cột phải trình bày giới thiệu, 5 thẻ kỹ năng dạng viên thuốc, học vấn và liên kết cá nhân.
+- **Kỹ thuật sử dụng:** CSS Grid 2 cột (`280px 1fr`), Flexbox, `border-radius: 50%` vẽ avatar chữ tròn, `border-radius: 999px` tạo thẻ chip kỹ năng, biến CSS (`:root`) và Responsive (`@media`).
 
 ## Cấu trúc thư mục
 ```text
@@ -89,25 +93,34 @@ cse122-2551261016/
 │   └── images/
 │       ├── DoubleRich.jpg
 │       └── preview.png
-└── ex08/
+├── ex08/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── traucau.jpg
+│       ├── comtrua.jpg
+│       ├── Suc_khoe_03.jpg
+│       ├── nosmoke.jpg
+│       ├── Am_thuc.jpg
+│       ├── nhac_thieu_nhi.jpg
+│       ├── Nhac_dan_ca.jpg
+│       ├── preview-1.png
+│       ├── preview-2.png
+│       └── preview-3.png
+└── ex09/
     ├── README.md
     ├── index.html
     ├── css/
     │   └── style.css
     └── images/
-        ├── traucau.jpg
-        ├── comtrua.jpg
-        ├── Suc_khoe_03.jpg
-        ├── nosmoke.jpg
-        ├── Am_thuc.jpg
-        ├── nhac_thieu_nhi.jpg
-        ├── Nhac_dan_ca.jpg
         └── preview.png
 ```
 
 ## Cách chạy
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/Dng266/cse122-2551261016.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex08/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex09/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
@@ -135,13 +148,16 @@ cse122-2551261016/
 
 ### Giao diện Bài 08 — Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?”
 **Phần 1: Đầu trang, Menu và Chuyên mục Tình yêu và gia đình**
-![Demo Bài 08 - Phần 1](ex08/images/preview1.png)
+![Demo Bài 08 - Phần 1](ex08/images/preview-1.png)
 
 **Phần 2: Chuyên mục Sức khỏe và Ẩm thực**
-![Demo Bài 08 - Phần 2](ex08/images/preview2.png)
+![Demo Bài 08 - Phần 2](ex08/images/preview-2.png)
 
 **Phần 3: Chuyên mục Âm nhạc và Chân trang**
-![Demo Bài 08 - Phần 3](ex08/images/preview3.png)
+![Demo Bài 08 - Phần 3](ex08/images/preview-3.png)
+
+### Giao diện Bài 09 — Trang Hồ sơ cá nhân trực tuyến (CV Online)
+![Demo Bài 09 - Trang Hồ sơ cá nhân CV Online](ex09/images/preview.png)
 
 ## Tác giả
 - **Họ và tên:** Nguyễn Minh Dương
