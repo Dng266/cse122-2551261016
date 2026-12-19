@@ -1,4 +1,4 @@
-root {
+:root {
   --bg-page: #f0f4f8;
   --bg-card: #ffffff;
   --color-primary: #0f766e;
@@ -34,7 +34,7 @@ body {
   max-width: 660px;
 }
 
-the-form {
+.the-form {
   width: 100%;
   max-width: 660px;
   background-color: var(--bg-card);
@@ -71,6 +71,17 @@ the-form {
   grid-template-columns: 1fr 1fr;
   gap: 16px;
   margin-bottom: 16px;
+}
+
+.nhom-truong {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.dong-2-cot .nhom-truong {
+  margin-bottom: 0;
 }
 
 .nhom-truong label {
@@ -160,3 +171,29 @@ the-form {
   background-color: var(--bg-reset-hover);
 }
 
+@media (max-width: 600px) {
+  .dau-form {
+    padding: 18px 20px;
+  }
+
+  .dau-form h1 {
+    font-size: 21px;
+  }
+
+  .noi-dung-form {
+    padding: 20px;
+  }
+
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .nhom-nut {
+    flex-direction: column;
+  }
+
+  .nut {
+    width: 100%;
+  }
+}
