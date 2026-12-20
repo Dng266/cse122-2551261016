@@ -1,0 +1,16 @@
+root {
+  --bg-page: #f2f6f2;
+  --bg-surface: #ffffff;
+  --color-primary: #2e7d32;
+  --color-primary-dark: #1b5e20;
+  --color-accent: #ffeb3b;
+  --color-border: #e0e6df;
+  --color-text: #1f2933;
+  --color-muted: #52606d;
+  --shadow-wrapper: rgba(27, 94, 32, 0.1);
+  --shadow-card: rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
