@@ -1,0 +1,23 @@
+root {
+  --bg-page: #0b1120;
+  --bg-calculator: #111827;
+  --bg-display: #022c22;
+  --color-display-text: #4ade80;
+  --color-display-muted: #86efac;
+  --bg-btn-number: #25313f;
+  --bg-btn-number-hover: #334155;
+  --bg-btn-operator: #0d6efd;
+  --bg-btn-operator-hover: #0b5ed7;
+  --bg-btn-clear: #dc2626;
+  --bg-btn-clear-hover: #b91c1c;
+  --bg-btn-equals: #16a34a;
+  --bg-btn-equals-hover: #15803d;
+  --color-text: #f8fafc;
+  --color-muted: #94a3b8;
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --shadow-calculator: rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+}
