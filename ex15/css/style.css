@@ -62,3 +62,18 @@ body {
   border: 1px solid var(--border-subtle);
   box-shadow: 0 20px 50px var(--shadow-calculator);
 }
+
+.display {
+  background-color: var(--bg-display);
+  color: var(--color-display-text);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  text-align: right;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  min-height: 86px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-x: auto;
+}
