@@ -1,0 +1,18 @@
+:root {
+  --bg-page: #f1f5f9;
+  --bg-wrapper: rgba(255, 255, 255, 0.94);
+  --bg-card: #ffffff;
+  --color-red: #c62828;
+  --color-blue: #1565c0;
+  --color-blue-hover: #0d47a1;
+  --color-text: #1e293b;
+  --color-muted: #64748b;
+  --color-white: #ffffff;
+  --border-card: #cccccc;
+  --border-input: #cbd5e1;
+  --shadow-wrapper: rgba(15, 23, 42, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
