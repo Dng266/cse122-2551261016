@@ -1,0 +1,20 @@
+:root {
+  --bg-page: #f5f3ff;
+  --bg-surface: #ffffff;
+  --color-primary: #6d28d9;
+  --color-primary-hover: #5b21b6;
+  --color-border: #ede9fe;
+  --color-input-border: #ddd6fe;
+  --color-text: #1f2937;
+  --color-muted: #6b7280;
+  --color-done: #9ca3af;
+  --color-white: #ffffff;
+  --bg-delete: #fde2e2;
+  --bg-delete-hover: #fecaca;
+  --color-delete: #b91c1c;
+  --shadow-app: rgba(0, 0, 0, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
