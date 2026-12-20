@@ -39,3 +39,21 @@ body {
   overflow: hidden;
   box-shadow: 0 14px 34px var(--shadow-app);
 }
+
+.app-header {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding: 18px 24px;
+}
+
+.app-header h1 {
+  margin: 0 0 4px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.app-header p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.92;
+}
