@@ -24,3 +24,13 @@ function loadTasks() {
     return [...defaultTasks];
   }
 }
+
+let tasks = loadTasks();
+
+function saveTasks() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(tasks));
+  } catch {
+    // Bỏ qua lỗi nếu trình duyệt chặn localStorage
+  }
+}
