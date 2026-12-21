@@ -35,3 +35,21 @@ body {
   width: 100%;
   max-width: 560px;
 }
+
+.page-header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.page-header h1 {
+  margin: 0 0 6px;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.page-header p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--color-muted);
+}
