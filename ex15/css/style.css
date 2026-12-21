@@ -77,3 +77,18 @@ body {
   justify-content: space-between;
   overflow-x: auto;
 }
+
+.expression {
+  font-size: 14px;
+  color: var(--color-display-muted);
+  min-height: 20px;
+  word-break: break-all;
+}
+
+.result {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-display-text);
+  word-break: break-all;
+}
