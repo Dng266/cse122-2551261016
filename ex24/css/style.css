@@ -18,3 +18,19 @@
 * {
   box-sizing: border-box;
 }
+
+body {
+  margin: 0;
+  padding: 36px 16px;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 1020px;
+  margin: 0 auto;
+}
