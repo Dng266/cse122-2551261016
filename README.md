@@ -1,7 +1,7 @@
 # Bài tập thực hành môn CSE122 - Phát triển Web
 
 ## Giới thiệu
-Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học **CSE122** được xây dựng bằng HTML5 ngữ nghĩa, CSS3 chuẩn hiện đại và thích ứng màn hình nhỏ (Responsive).
+Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học **CSE122** được xây dựng bằng HTML5 ngữ nghĩa, CSS3 chuẩn hiện đại, JavaScript tương tác và thích ứng màn hình nhỏ (Responsive).
 
 ### 1. Bài 01: Trang thơ “Bốn mùa” (`ex01/`)
 - **Mô tả ngắn:** Trang web trình bày bài thơ **BỐN MÙA** gồm 3 khổ thơ đặt trong khung nền vàng nhạt (`#FFFDE7`), dải tiêu đề hồng phấn (`#FFD9E6`), phân tách giữa các khổ bằng đường kẻ ngang xanh dương và phối màu chữ đan xen xanh – đỏ.
@@ -46,6 +46,10 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 ### 11. Bài 11: Thư viện ảnh danh thắng Việt Nam (`ex11/`)
 - **Mô tả ngắn:** Trang thư viện ảnh trên nền giao diện tối hiện đại (`#0f172a`) trình bày bộ sưu tập 6 danh thắng tiêu biểu của Việt Nam (Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc, Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha) theo lưới 3 cột × 2 hàng đồng đều.
 - **Kỹ thuật sử dụng:** Cặp thẻ ngữ nghĩa `<figure>` và `<figcaption>`, CSS Grid 3 cột (`repeat(3, 1fr)`, `gap: 18px`), đồng bộ ảnh `height: 170px; object-fit: cover; display: block;`, biến CSS (`:root`), trạng thái `:focus-within` / `:focus-visible` và Responsive (`@media`).
+
+### 12. Bài 12: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm (`ex12/`)
+- **Mô tả ngắn:** Ứng dụng mô phỏng tờ lịch bloc truyền thống hiển thị 4 dòng thông tin (Năm, Tháng, Ngày, Thứ trong tuần), lời chào tự động theo giờ thực tế và biểu mẫu tra cứu ngày bất kỳ cập nhật trực tiếp mà không tải lại trang.
+- **Kỹ thuật sử dụng:** `new Date(year, monthIndex, day)`, `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })`, `event.preventDefault()`, HTML5 ngữ nghĩa (`<header>`, `<main>`, `<footer>` ngang hàng), biến CSS (`:root`), font hệ thống hiện đại, `:focus-visible`, `@media (prefers-reduced-motion: reduce)` và Responsive (`@media`).
 
 ## Cấu trúc thư mục
 ```text
@@ -131,24 +135,34 @@ cse122-2551261016/
 │   │   └── style.css
 │   └── images/
 │       └── preview.png
-└── ex11/
+├── ex11/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-mekong.jpg
+│       ├── 6-phong-nha.jpg
+│       └── preview.png
+└── ex12/
     ├── README.md
     ├── index.html
     ├── css/
     │   └── style.css
+    ├── js/
+    │   └── script.js
     └── images/
-        ├── 1-vinh-ha-long.jpg
-        ├── 2-son-doong.jpg
-        ├── 3-thac-ban-gioc.jpg
-        ├── 4-fansipan.jpg
-        ├── 5-mekong.jpg
-        ├── 6-phong-nha.jpg
+        ├── Nen.gif
         └── preview.png
 ```
 
 ## Cách chạy
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/Dng266/cse122-2551261016.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex11/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex12/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
@@ -192,6 +206,9 @@ cse122-2551261016/
 
 ### Giao diện Bài 11 — Thư viện ảnh danh thắng Việt Nam (figure / figcaption)
 ![Demo Bài 11 - Thư viện ảnh danh thắng Việt Nam](ex11/images/preview.png)
+
+### Giao diện Bài 12 — Ứng dụng In lịch tờ theo Ngày – Tháng – Năm
+![Demo Bài 12 - In lịch tờ theo Ngày – Tháng – Năm](ex12/images/preview.png)
 
 ## Tác giả
 - **Họ và tên:** Nguyễn Minh Dương
