@@ -48,3 +48,19 @@ body {
   text-transform: uppercase;
   color: var(--color-text);
 }
+
+.clock-board {
+  background-color: var(--bg-clock);
+  border: 2px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 20px 14px;
+  display: inline-block;
+  width: 100%;
+}
+
+.clock-digits {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
