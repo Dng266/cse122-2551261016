@@ -40,3 +40,8 @@ function validateFullName() {
   }
   return setFieldState(fullNameInput, fullNameFeedback, true);
 }
+
+emailInput.addEventListener("input", () => {
+  resetStatus();
+  validateEmail();
+});
