@@ -1,4 +1,4 @@
-root {
+:root {
   --bg-page: #0b1120;
   --bg-calculator: #111827;
   --bg-display: #022c22;
@@ -91,8 +91,87 @@ body {
   line-height: 1.2;
   color: var(--color-display-text);
   word-break: break-all;
-}\
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  border: none;
+  border-radius: 10px;
+  padding: 14px 0;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--color-display-text);
+  outline-offset: 2px;
+}
+
+.btn-number {
+  background-color: var(--bg-btn-number);
+}
+
+.btn-number:hover {
+  background-color: var(--bg-btn-number-hover);
+}
+
+.btn-operator {
+  background-color: var(--bg-btn-operator);
+}
+
+.btn-operator:hover {
+  background-color: var(--bg-btn-operator-hover);
+}
+
+.btn-clear {
+  background-color: var(--bg-btn-clear);
+}
+
+.btn-clear:hover {
+  background-color: var(--bg-btn-clear-hover);
+}
+
+.btn-equals {
+  background-color: var(--bg-btn-equals);
+}
 
 .btn-equals:hover {
   background-color: var(--bg-btn-equals-hover);
+}
+
+.btn-zero {
+  grid-column: span 2;
+}
+
+.page-footer {
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--color-muted);
+}
+
+.page-footer p {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+
+  .btn:active {
+    transform: none;
+  }
 }
