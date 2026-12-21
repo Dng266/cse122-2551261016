@@ -1,0 +1,16 @@
+:root {
+  --bg-page: #070b12;
+  --bg-stage: #1c2226;
+  --bg-btn: #1c252c;
+  --bg-btn-hover: #28343e;
+  --bg-btn-active: #0d6efd;
+  --border-btn: #334155;
+  --color-text: #f1f5f9;
+  --color-muted: #94a3b8;
+  --color-white: #ffffff;
+  --shadow-stage: rgba(0, 0, 0, 0.45);
+}
+
+* {
+  box-sizing: border-box;
+}
