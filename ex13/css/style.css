@@ -65,6 +65,19 @@ body {
   gap: 6px;
 }
 
+.clock-digits img {
+  display: block;
+  width: 42px;
+  height: 68px;
+  object-fit: contain;
+}
+
+.clock-digits img.colon {
+  width: 18px;
+  height: 68px;
+  transition: opacity 0.2s ease;
+}
+
 .clock-digits img.colon.is-dim {
   opacity: 0.2;
 }
@@ -113,3 +126,28 @@ button:focus-visible {
   .clock-board {
     padding: 16px 10px;
   }
+
+  .clock-digits {
+    gap: 3px;
+  }
+
+  .clock-digits img {
+    width: 32px;
+    height: 52px;
+  }
+
+  .clock-digits img.colon {
+    width: 14px;
+    height: 52px;
+  }
+
+  .greeting-text {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clock-digits img.colon {
+    transition: none;
+  }
+}
