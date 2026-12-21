@@ -1,0 +1,14 @@
+:root {
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --color-text: #0f172a;
+  --color-muted: #64748b;
+  --color-white: #ffffff;
+  --color-accent: #2563eb;
+  --shadow-card: rgba(15, 23, 42, 0.14);
+  --shadow-card-hover: rgba(15, 23, 42, 0.24);
+}
+
+* {
+  box-sizing: border-box;
+}
