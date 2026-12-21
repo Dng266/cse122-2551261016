@@ -1,0 +1,15 @@
+:root {
+  --color-red-primary: #c62828;
+  --color-red-dark: #8e0000;
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-topic: #ffe58f;
+  --border-subtle: #e2e8f0;
+  --color-text: #1e293b;
+  --color-white: #ffffff;
+  --color-menu-border: rgba(255, 255, 255, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+}
