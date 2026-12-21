@@ -13,6 +13,7 @@
       <h1>Đăng ký tài khoản</h1>
       <p>Vui lòng nhập đầy đủ thông tin bên dưới để tạo tài khoản mới.</p>
     </header>
+
     <main class="main-content">
       <form class="register-form" id="register-form" novalidate>
         <div class="form-group">
@@ -44,20 +45,7 @@
         </div>
 
         <div class="form-group">
-          <label for="email">Email</label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            placeholder="an.nv@tlu.edu.vn"
-            autocomplete="email"
-            aria-required="true"
-            aria-describedby="email-feedback"
-          >
-          <div class="feedback" id="email-feedback" aria-live="polite"></div>
-        </div>
-
-        <label for="password">Mật khẩu</label>
+          <label for="password">Mật khẩu</label>
           <input
             type="password"
             id="password"
@@ -69,3 +57,32 @@
           >
           <div class="feedback" id="password-feedback" aria-live="polite"></div>
         </div>
+
+        <div class="form-group">
+          <label for="confirm-password">Xác nhận mật khẩu</label>
+          <input
+            type="password"
+            id="confirm-password"
+            name="confirm_password"
+            placeholder="Nhập lại mật khẩu ở trên"
+            autocomplete="new-password"
+            aria-required="true"
+            aria-describedby="confirm-password-feedback"
+          >
+          <div class="feedback" id="confirm-password-feedback" aria-live="polite"></div>
+        </div>
+
+        <button type="submit" class="submit-btn">Đăng ký</button>
+
+        <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+      </form>
+    </main>
+
+    <footer class="page-footer">
+      <p>CSE122 &middot; Bài 17 &mdash; Kiểm tra dữ liệu biểu mẫu bằng JavaScript</p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
