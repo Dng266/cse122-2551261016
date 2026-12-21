@@ -86,3 +86,26 @@ body {
   outline-offset: 1px;
   border-color: var(--color-primary);
 }
+
+.add-btn {
+  padding: 10px 20px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-white);
+  background-color: var(--color-primary);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.add-btn:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.add-btn:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
