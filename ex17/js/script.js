@@ -11,3 +11,7 @@ const confirmPasswordFeedback = document.getElementById("confirm-password-feedba
 const formStatus = document.getElementById("form-status");
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function setFieldState(input, feedbackEl, isValid, message) {
+  input.classList.remove("is-error", "is-valid");
+  feedbackEl.classList.remove("is-error", "is-valid");
