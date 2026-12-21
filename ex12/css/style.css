@@ -84,3 +84,10 @@ body {
   color: var(--color-red);
   margin: 6px 0;
 }
+
+.form-fields {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  justify-content: center;
+}
