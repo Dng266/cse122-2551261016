@@ -53,3 +53,11 @@ body {
   font-size: 14.5px;
   color: var(--color-muted);
 }
+
+.register-form {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-card);
+  border-radius: 12px;
+  padding: 24px 26px;
+  box-shadow: 0 12px 28px var(--shadow-card);
+}
