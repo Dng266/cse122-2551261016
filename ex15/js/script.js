@@ -43,3 +43,21 @@ function tokenize(expr) {
         numStr += expr[i];
         i += 1;
       }
+
+      keypad.addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button) {
+    return;
+  }
+
+  const action = button.dataset.action;
+  const value = button.dataset.value;
+
+  if (action === "clear") {
+    clearAll();
+  } else if (action === "equals") {
+    calculateResult();
+  } else if (value !== undefined) {
+    appendValue(value);
+  }
+});
