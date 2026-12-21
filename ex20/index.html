@@ -30,6 +30,8 @@
           <p class="artistic-text">Special For You</p>
         </div>
       </section>
+
+      <!-- Thanh điều khiển 13 nút hiệu ứng -->
       <nav class="button-bar" id="effect-controls" aria-label="Chọn hiệu ứng ảnh">
         <button type="button" class="effect-btn is-active" data-effect="gray" aria-pressed="true">Gray</button>
         <button type="button" class="effect-btn" data-effect="xray" aria-pressed="false">Xray</button>
@@ -53,3 +55,57 @@
       <p>CSE122 &middot; Bài 20 &mdash; CSS3 Filter, Transform &amp; SVG Filter</p>
     </footer>
   </div>
+
+  <!-- Bộ lọc SVG tạo hiệu ứng gợn sóng (Wave) -->
+  <svg class="svg-filters" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="wave">
+        <feTurbulence
+          type="turbulence"
+          baseFrequency="0.02 0.05"
+          numOctaves="2"
+          result="turbulence"
+        />
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="turbulence"
+          scale="10"
+          xChannelSelector="R"
+          yChannelSelector="G"
+        />
+      </filter>
+    </defs>
+  </svg>
+
+  <script>
+    const effectTarget = document.getElementById("effect-target");
+    const controls = document.getElementById("effect-controls");
+    const statusText = document.getElementById("effect-status");
+    const buttons = controls.querySelectorAll(".effect-btn");
+
+    const ALL_EFFECT_CLASSES = Array.from(buttons).map(
+      (btn) => `effect-${btn.dataset.effect}`
+    );
+
+    controls.addEventListener("click", (event) => {
+      const button = event.target.closest(".effect-btn");
+      if (!button) return;
+
+      const selectedEffect = button.dataset.effect;
+
+      // Cập nhật class hiệu ứng trên khung ảnh
+      effectTarget.classList.remove(...ALL_EFFECT_CLASSES);
+      effectTarget.classList.add(`effect-${selectedEffect}`);
+
+      // Cập nhật trạng thái active và ARIA cho các nút
+      buttons.forEach((btn) => {
+        const isActive = btn === button;
+        btn.classList.toggle("is-active", isActive);
+        btn.setAttribute("aria-pressed", String(isActive));
+      });
+
+      statusText.textContent = `Đang áp dụng hiệu ứng: ${button.textContent}`;
+    });
+  </script>
+</body>
+</html>
