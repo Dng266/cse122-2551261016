@@ -62,3 +62,25 @@ body {
   margin: 0 auto;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
+
+.calendar-year {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-red);
+  margin-bottom: 4px;
+}
+
+.calendar-month {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-blue);
+  margin-bottom: 6px;
+}
+
+.calendar-day {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-red);
+  margin: 6px 0;
+}
