@@ -28,3 +28,33 @@ function getGreetingByHour(hour) {
   }
   return "Chào buổi tối!";
 }
+
+function padTwoDigits(number) {
+  return String(number).padStart(2, "0");
+}
+
+function updateClock() {
+  const now = new Date();
+  const hours = now.getHours();
+  const minutes = now.getMinutes();
+  const seconds = now.getSeconds();
+
+  setDigitImage(hourTens, Math.floor(hours / 10));
+  setDigitImage(hourOnes, hours % 10);
+
+  setDigitImage(minTens, Math.floor(minutes / 10));
+  setDigitImage(minOnes, minutes % 10);
+
+  setDigitImage(secTens, Math.floor(seconds / 10));
+  setDigitImage(secOnes, seconds % 10);
+
+  const isOddSecond = seconds % 2 === 1;
+  colon1.classList.toggle("is-dim", isOddSecond);
+  colon2.classList.toggle("is-dim", isOddSecond);
+
+  greetingMessage.textContent = getGreetingByHour(hours);
+  clockSrText.textContent = `Bây giờ là ${padTwoDigits(hours)} giờ ${padTwoDigits(minutes)} phút ${padTwoDigits(seconds)} giây`;
+}
+
+updateClock();
+setInterval(updateClock, 1000);
