@@ -8,3 +8,17 @@
   --thumb: #ffffff;
   --muted: #64748b;
 }
+body.dark {
+  --bg: #0f172a;
+  --text: #e2e8f0;
+  --card: #1e293b;
+  --border: #334155;
+  --accent: #60a5fa;
+  --toggle-track: #60a5fa;
+  --thumb: #ffffff;
+  --muted: #94a3b8;
+}
+
+* {
+  box-sizing: border-box;
+}
