@@ -21,3 +21,25 @@ function normalizeForCalc(expr) {
     .replaceAll("−", "-")
     .replace(/\s+/g, "");
 }
+
+function tokenize(expr) {
+  const tokens = [];
+  let i = 0;
+
+  while (i < expr.length) {
+    const ch = expr[i];
+
+    if (/\d|\./.test(ch)) {
+      let numStr = "";
+      let dotCount = 0;
+
+      while (i < expr.length && /\d|\./.test(expr[i])) {
+        if (expr[i] === ".") {
+          dotCount += 1;
+          if (dotCount > 1) {
+            throw new Error("Invalid number");
+          }
+        }
+        numStr += expr[i];
+        i += 1;
+      }
