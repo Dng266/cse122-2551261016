@@ -58,3 +58,30 @@ function createWonderCard(wonder, index) {
   img.height = 150;
   img.decoding = "async";
   img.loading = index === 0 ? "eager" : "lazy";
+
+  const body = document.createElement("div");
+  body.className = "wonder-body";
+
+  const title = document.createElement("h2");
+  title.className = "wonder-title";
+  title.textContent = `${wonder.id}.${wonder.name}`;
+
+  const desc = document.createElement("p");
+  desc.className = "wonder-description";
+  desc.textContent = wonder.description;
+
+  body.append(title, desc);
+  card.append(img, body);
+
+  return card;
+}
+
+function renderWonders() {
+  const fragment = document.createDocumentFragment();
+  wonders.forEach((wonder, index) => {
+    fragment.appendChild(createWonderCard(wonder, index));
+  });
+  wondersGrid.appendChild(fragment);
+}
+
+renderWonders();
