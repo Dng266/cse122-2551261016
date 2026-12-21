@@ -1,7 +1,7 @@
 # Bài tập thực hành môn CSE122 - Phát triển Web
 
 ## Giới thiệu
-Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học **CSE122** (từ Bài 01 đến Bài 13), được xây dựng bằng HTML5 ngữ nghĩa, CSS3 chuẩn hiện đại, JavaScript tương tác và thích ứng màn hình nhỏ (Responsive).
+Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học **CSE122** (từ Bài 01 đến Bài 17), được xây dựng bằng HTML5 ngữ nghĩa, CSS3 chuẩn hiện đại, JavaScript tương tác, đáp ứng tiêu chuẩn trợ năng (Accessibility) và thích ứng màn hình nhỏ (Responsive).
 
 ### 1. Bài 01: Trang thơ “Bốn mùa” (`ex01/`)
 - **Mô tả ngắn:** Trang web trình bày bài thơ **BỐN MÙA** gồm 3 khổ thơ đặt trong khung nền vàng nhạt (`#FFFDE7`), dải tiêu đề hồng phấn (`#FFD9E6`), phân tách giữa các khổ bằng đường kẻ ngang xanh dương và phối màu chữ đan xen xanh – đỏ.
@@ -54,6 +54,22 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 ### 13. Bài 13: Đồng hồ số điện tử thời gian thực (`ex13/`)
 - **Mô tả ngắn:** Ứng dụng đồng hồ điện tử LED 7 thanh hiển thị `hh:mm:ss` bằng bộ ảnh GIF (`00.gif`–`09.gif`) và dấu hai chấm nhấp nháy (`haicham.gif`) trên nền đen `#000000`, kèm lời chào tự động theo giờ hệ thống.
 - **Kỹ thuật sử dụng:** `setInterval(updateClock, 1000)`, tách chữ số bằng `Math.floor(n / 10)` và `n % 10`, HTML5 ngữ nghĩa, biến CSS (`:root`), `prefers-reduced-motion` và Responsive (`@media`).
+
+### 14. Bài 14: Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” (`ex14/`)
+- **Mô tả ngắn:** Trang chuyên đề với dải tiêu đề xanh lá đậm (`#2E7D32`) chữ vàng tươi (`#FFEB3B`), đoạn dẫn nhập in nghiêng và lưới 3 cột × 2 hàng hiển thị 6 kỳ quan thiên nhiên Việt Nam kết xuất động từ JavaScript.
+- **Kỹ thuật sử dụng:** Kết xuất DOM từ mảng đối tượng JavaScript, CSS Grid (`repeat(3, 1fr)`), ảnh `height: 150px; object-fit: cover;` có viền đáy xanh lá `3px`, HTML5 ngữ nghĩa, `:focus-visible`, `prefers-reduced-motion` và Responsive (`@media`).
+
+### 15. Bài 15: Ứng dụng Máy tính bỏ túi đơn giản (Calculator) (`ex15/`)
+- **Mô tả ngắn:** Ứng dụng máy tính bỏ túi với màn hình xanh rêu tối (`#022c22`) chữ xanh lá sáng (`#4ade80`), bàn phím lưới 4 cột × 5 hàng (nút `0` chiếm 2 cột), hỗ trợ cả chuột và bàn phím, tính toán biểu thức an toàn không dùng `eval()`.
+- **Kỹ thuật sử dụng:** `grid-template-columns: repeat(4, 1fr)`, `grid-column: span 2`, thuật toán Shunting-yard / RPN trong JavaScript, HTML5 ngữ nghĩa, `:focus-visible` và `prefers-reduced-motion`.
+
+### 16. Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List) (`ex16/`)
+- **Mô tả ngắn:** Ứng dụng To-do List tông tím đậm (`#6d28d9`) cho phép thêm công việc mới, đánh dấu hoàn thành (ô vuông tím, chữ gạch ngang xám `#9ca3af`), xóa công việc và tự động cập nhật số việc chưa hoàn thành.
+- **Kỹ thuật sử dụng:** Quản lý mảng trạng thái trong JavaScript, thao tác DOM an toàn với `createElement` + `DocumentFragment`, `localStorage`, HTML5 ngữ nghĩa, `:focus-visible`, `prefers-reduced-motion` và Responsive (`@media`).
+
+### 17. Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) (`ex17/`)
+- **Mô tả ngắn:** Biểu mẫu đăng ký tài khoản gồm 4 trường (Họ và tên, Email, Mật khẩu, Xác nhận mật khẩu) với phản hồi trực quan viền xanh lá (`#16a34a`) khi hợp lệ và viền đỏ (`#dc2626`) nền hồng nhạt (`#fef2f2`) kèm lý do lỗi cụ thể khi không hợp lệ.
+- **Kỹ thuật sử dụng:** Client-side Validation bằng JavaScript, Regex kiểm tra Email, đối chiếu mật khẩu nhập lại, sự kiện `input` và `submit`, HTML5 ngữ nghĩa, ARIA (`aria-invalid`, `aria-describedby`, `aria-live`), `:focus-visible` và `prefers-reduced-motion`.
 
 ## Cấu trúc thư mục
 ```text
@@ -162,7 +178,51 @@ cse122-2551261016/
 │   └── images/
 │       ├── Nen.gif
 │       └── preview.png
-└── ex13/
+├── ex13/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       ├── 00.gif ... 09.gif
+│       ├── haicham.gif
+│       └── preview.png
+├── ex14/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-mekong.jpg
+│       ├── 6-phong-nha.jpg
+│       └── preview.png
+├── ex15/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── preview.png
+├── ex16/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── preview.png
+└── ex17/
     ├── README.md
     ├── index.html
     ├── css/
@@ -170,14 +230,12 @@ cse122-2551261016/
     ├── js/
     │   └── script.js
     └── images/
-        ├── 00.gif ... 09.gif
-        ├── haicham.gif
         └── preview.png
 ```
 
 ## Cách chạy
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/Dng266/cse122-2551261016.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex13/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex17/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
@@ -227,6 +285,18 @@ cse122-2551261016/
 
 ### Giao diện Bài 13 — Đồng hồ số điện tử thời gian thực
 ![Demo Bài 13 - Đồng hồ số điện tử thời gian thực](ex13/images/preview.png)
+
+### Giao diện Bài 14 — Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam”
+![Demo Bài 14 - 6 Kỳ quan thiên nhiên Việt Nam](ex14/images/preview.png)
+
+### Giao diện Bài 15 — Ứng dụng Máy tính bỏ túi đơn giản (Calculator)
+![Demo Bài 15 - Máy tính bỏ túi](ex15/images/preview.png)
+
+### Giao diện Bài 16 — Ứng dụng Quản lý danh sách việc cần làm (To-do List)
+![Demo Bài 16 - Danh sách việc cần làm](ex16/images/preview.png)
+
+### Giao diện Bài 17 — Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
+![Demo Bài 17 - Kiểm tra dữ liệu biểu mẫu](ex17/images/preview.png)
 
 ## Tác giả
 - **Họ và tên:** Nguyễn Minh Dương
