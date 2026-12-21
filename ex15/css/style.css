@@ -91,4 +91,8 @@ body {
   line-height: 1.2;
   color: var(--color-display-text);
   word-break: break-all;
+}\
+
+.btn-equals:hover {
+  background-color: var(--bg-btn-equals-hover);
 }
