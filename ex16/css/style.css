@@ -150,3 +150,130 @@ body {
   outline-offset: 2px;
   border-radius: 4px;
 }
+
+.checkbox-box {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  border: 2px solid var(--color-primary);
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-white);
+  font-size: 13px;
+  font-weight: 700;
+  background-color: var(--bg-surface);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.task-text {
+  line-height: 1.45;
+  word-break: break-word;
+  transition: color 0.2s ease;
+}
+
+.task-item.done .checkbox-box {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.task-item.done .task-text {
+  text-decoration: line-through;
+  color: var(--color-done);
+}
+
+.delete-btn {
+  flex-shrink: 0;
+  background-color: var(--bg-delete);
+  color: var(--color-delete);
+  border: none;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: var(--bg-delete-hover);
+}
+
+.delete-btn:focus-visible {
+  outline: 2px solid var(--color-delete);
+  outline-offset: 2px;
+}
+
+.empty-state {
+  margin: 14px 0 8px;
+  text-align: center;
+  font-size: 14.5px;
+  color: var(--color-muted);
+}
+
+.app-footer {
+  padding: 14px 24px 18px;
+  border-top: 1px solid var(--color-border);
+  background-color: #faf8ff;
+}
+
+.task-counter {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  .app-header {
+    padding: 16px 18px;
+  }
+
+  .app-header h1 {
+    font-size: 20px;
+  }
+
+  .app-main {
+    padding: 16px 18px 8px;
+  }
+
+  .add-task-form {
+    flex-direction: column;
+  }
+
+  .add-btn {
+    width: 100%;
+  }
+
+  .app-footer {
+    padding: 12px 18px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .add-task-form input,
+  .add-btn,
+  .checkbox-box,
+  .task-text,
+  .delete-btn {
+    transition: none;
+  }
+}
