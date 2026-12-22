@@ -1,3 +1,4 @@
+/* Chế độ Sáng (mặc định) */
 :root {
   --bg: #ffffff;
   --text: #0f172a;
@@ -8,6 +9,8 @@
   --thumb: #ffffff;
   --muted: #64748b;
 }
+
+/* Chế độ Tối */
 body.dark {
   --bg: #0f172a;
   --text: #e2e8f0;
@@ -22,6 +25,7 @@ body.dark {
 * {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -54,6 +58,7 @@ body {
   color: var(--text);
 }
 
+/* Nút gạt hình viên thuốc 64px x 32px */
 .theme-toggle {
   position: relative;
   width: 64px;
@@ -70,4 +75,101 @@ body {
 .theme-toggle:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
+}
+
+.toggle-thumb {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--thumb);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+body.dark .toggle-thumb {
+  transform: translateX(32px);
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.feature-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 22px 24px;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.feature-card h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent);
+  transition: color 0.3s ease;
+}
+
+.feature-card p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--text);
+}
+
+.feature-card code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.95em;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background-color: rgba(148, 163, 184, 0.16);
+}
+
+.theme-status {
+  margin: 4px 0 0;
+  font-size: 14.5px;
+  color: var(--muted);
+}
+
+.page-footer {
+  margin-top: 28px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+  transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.page-footer p {
+  margin: 0;
+}
+
+@media (max-width: 540px) {
+  .page-wrapper {
+    padding: 20px 14px 28px;
+  }
+
+  .top-bar h1 {
+    font-size: 22px;
+  }
+
+  .feature-card {
+    padding: 16px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .theme-toggle,
+  .toggle-thumb,
+  .feature-card,
+  .feature-card h2,
+  .page-footer {
+    transition: none;
+  }
 }
