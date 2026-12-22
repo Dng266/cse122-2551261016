@@ -106,3 +106,9 @@ body {
   font-weight: 700;
   color: var(--color-text);
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .plan,
+  .plan-btn {
+    transition: none;
+  }
