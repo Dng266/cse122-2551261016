@@ -52,3 +52,11 @@ body {
   font-size: 14.5px;
   color: var(--color-muted);
 }
+
+.main-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
