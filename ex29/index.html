@@ -100,3 +100,11 @@
   <footer class="container text-center fg-3 mt-5">
     <p class="mb-0">&copy; 2026 CSE122 &middot; Bài 29 &mdash; Bảng dữ liệu sinh viên &amp; Phân trang (Bootstrap 6)</p>
   </footer>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module">
+    const pagination = document.getElementById("pagination");
+    const pageItems = Array.from(pagination.querySelectorAll(".page-item[data-page]"));
+    const prevItem = pagination.querySelector('[data-page="prev"]');
+    const nextItem = pagination.querySelector('[data-page="next"]');
+    const numberItems = pageItems.filter((item) => !isNaN(Number(item.dataset.page)));
+    const totalPages = numberItems.length;
