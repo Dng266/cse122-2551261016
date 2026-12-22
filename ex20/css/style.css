@@ -83,3 +83,8 @@ body {
     transform 0.35s ease,
     opacity 0.35s ease;
 }
+
+.effect-btn:hover {
+  background-color: var(--bg-btn-hover);
+  border-color: #64748b;
+}
