@@ -108,3 +108,8 @@
     const nextItem = pagination.querySelector('[data-page="next"]');
     const numberItems = pageItems.filter((item) => !isNaN(Number(item.dataset.page)));
     const totalPages = numberItems.length;
+    let currentPage = 1;
+
+    function setActivePage(page) {
+      if (page < 1 || page > totalPages) return;
+      currentPage = page;
