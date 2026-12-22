@@ -38,3 +38,11 @@ body {
   margin: 0 auto;
   padding: 28px 24px 36px;
 }
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
