@@ -64,3 +64,8 @@ body {
   background-color: #e2e8f0;
   transition: box-shadow 0.35s ease;
 }
+
+.photo-card:hover img,
+.photo-card:focus-visible img {
+  transform: scale(1.12);
+}
