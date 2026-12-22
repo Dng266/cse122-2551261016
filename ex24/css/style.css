@@ -86,3 +86,16 @@ body {
 .plan.hot:hover {
   transform: translateY(-14px);
 }
+
+.plan-badge {
+  display: inline-block;
+  background-color: var(--bg-badge);
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
