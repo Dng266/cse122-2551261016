@@ -54,3 +54,13 @@ body {
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
+
+.photo-card {
+  position: relative;
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px var(--shadow-card);
+  background-color: #e2e8f0;
+  transition: box-shadow 0.35s ease;
+}
