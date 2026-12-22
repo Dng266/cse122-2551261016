@@ -46,3 +46,10 @@ body {
   gap: 16px;
   margin-bottom: 24px;
 }
+
+.top-bar h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text);
+}
