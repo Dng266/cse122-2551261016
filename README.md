@@ -1,7 +1,7 @@
 # Bài tập thực hành môn CSE122 - Phát triển Web
 
 ## Giới thiệu
-Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học **CSE122** (từ Bài 01 đến Bài 17), được xây dựng bằng HTML5 ngữ nghĩa, CSS3 chuẩn hiện đại, JavaScript tương tác, đáp ứng tiêu chuẩn trợ năng (Accessibility) và thích ứng màn hình nhỏ (Responsive).
+Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học **CSE122** (từ Bài 01 đến Bài 24), được xây dựng bằng HTML5 ngữ nghĩa, CSS3 chuẩn hiện đại, JavaScript tương tác, đáp ứng tiêu chuẩn trợ năng (Accessibility) và thích ứng màn hình nhỏ (Responsive).
 
 ### 1. Bài 01: Trang thơ “Bốn mùa” (`ex01/`)
 - **Mô tả ngắn:** Trang web trình bày bài thơ **BỐN MÙA** gồm 3 khổ thơ đặt trong khung nền vàng nhạt (`#FFFDE7`), dải tiêu đề hồng phấn (`#FFD9E6`), phân tách giữa các khổ bằng đường kẻ ngang xanh dương và phối màu chữ đan xen xanh – đỏ.
@@ -70,6 +70,34 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 ### 17. Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) (`ex17/`)
 - **Mô tả ngắn:** Biểu mẫu đăng ký tài khoản gồm 4 trường (Họ và tên, Email, Mật khẩu, Xác nhận mật khẩu) với phản hồi trực quan viền xanh lá (`#16a34a`) khi hợp lệ và viền đỏ (`#dc2626`) nền hồng nhạt (`#fef2f2`) kèm lý do lỗi cụ thể khi không hợp lệ.
 - **Kỹ thuật sử dụng:** Client-side Validation bằng JavaScript, Regex kiểm tra Email, đối chiếu mật khẩu nhập lại, sự kiện `input` và `submit`, HTML5 ngữ nghĩa, ARIA (`aria-invalid`, `aria-describedby`, `aria-live`), `:focus-visible` và `prefers-reduced-motion`.
+
+### 18. Bài 18: Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột (`ex18/`)
+- **Mô tả ngắn:** Trang bài viết ẩm thực với tiêu đề 2 dòng màu cam đậm (`#E65100`), bố cục 2 cột `2fr 1fr` (cột trái có Drop Cap ở đoạn đầu, cột phải là ảnh `Diendien.jpg` bo góc `8px`) và hộp **Hương vị miền Nam** nền xanh nhạt (`#f4fbf4`) viền xanh lá (`#2E7D32`) chia 7 đặc sản thành 2 cột.
+- **Kỹ thuật sử dụng:** `grid-template-columns: 2fr 1fr`, `p:first-of-type::first-letter`, `columns: 2`, HTML5 ngữ nghĩa (`<article>`, `<figure>`, `<aside>`), biến CSS (`:root`), `:focus-visible`, `prefers-reduced-motion` và Responsive (`@media`).
+
+### 19. Bài 19: Trang địa danh “Mũi Né – Huyền bí và quyến rũ” (`ex19/`)
+- **Mô tả ngắn:** Trang giới thiệu đồi cát Mũi Né với bố cục 2 cột `300px 1fr`, tiêu đề vàng đồng (`#C9A227`) đổ bóng kép (`text-shadow`), khung nội dung viền nét đứt cam (`2px dashed #E07B00`) và tô nổi bật từ khóa địa danh.
+- **Kỹ thuật sử dụng:** `grid-template-columns: 300px 1fr`, `text-shadow` kép, `box-shadow`, `border: 2px dashed #E07B00`, HTML5 ngữ nghĩa (`<article>`, `<figure>`, `<mark>`), biến CSS (`:root`), `:focus-visible`, `prefers-reduced-motion` và Responsive (`@media`).
+
+### 20. Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter (`ex20/`)
+- **Mô tả ngắn:** Ứng dụng thử nghiệm 13 hiệu ứng ảnh (`Gray`, `Xray`, `Invert`, `FlipH`, `FlipV`, `Glow`, `Shadow`, `Bold Shadow`, `DropShadow`, `Blur`, `Wave`, `Mask`, `Alpha`) trên khung tối `#1c2226` kèm dòng chữ nghệ thuật *“Special For You”* ánh kim chuyển sắc.
+- **Kỹ thuật sử dụng:** CSS3 `filter`, `transform` (`scaleX`/`scaleY`), `opacity`, `mask-image`, SVG `<filter id="wave">`, `background-clip: text`, HTML5 ngữ nghĩa, ARIA, `:focus-visible` và `prefers-reduced-motion`.
+
+### 21. Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas (`ex21/`)
+- **Mô tả ngắn:** Cổng thông tin “Hệ thống bài tập Lập trình Web” chia 4 vùng (`banner`, `menu`, `main`, `ads`) bằng CSS Grid Areas thay thế `<frameset>`, với banner đỏ `#C62828`, menu dọc chuyển sắc `#C62828` → `#8E0000` và cột quảng cáo bên phải.
+- **Kỹ thuật sử dụng:** `grid-template-areas`, `linear-gradient`, HTML5 ngữ nghĩa (`<header>`, `<nav>`, `<main>`, `<aside>`), biến CSS (`:root`), `:focus-visible`, `prefers-reduced-motion` và Responsive (`@media`) gộp 1 cột.
+
+### 22. Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS (`ex22/`)
+- **Mô tả ngắn:** Trang minh họa Dark / Light Theme hiện đại với 3 thẻ thông tin, nút gạt hình viên thuốc (`64px × 32px`), chuyển màu mượt không bị giật và lưu trạng thái vào `localStorage`.
+- **Kỹ thuật sử dụng:** CSS Custom Properties (`:root` và `body.dark`), `transition`, JavaScript `classList.toggle`, `role="switch"` / `aria-checked`, `aria-live="polite"`, `:focus-visible` và `prefers-reduced-motion`.
+
+### 23. Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom (`ex23/`)
+- **Mô tả ngắn:** Thư viện 6 danh thắng Việt Nam dạng lưới 3 cột, ô ảnh bo góc `12px` đổ bóng mềm, hiệu ứng phóng to mượt (`transform: scale(1.12)`) khi rê chuột và lớp phủ tên địa danh dùng `position: absolute` + `linear-gradient`.
+- **Kỹ thuật sử dụng:** CSS Grid (`repeat(3, 1fr)`), `overflow: hidden`, `object-fit: cover`, `transform: scale(1.12)`, `position: absolute`, `linear-gradient`, HTML5 ngữ nghĩa (`<figure>`, `<figcaption>`), `:focus-visible`, `prefers-reduced-motion` và Responsive (`@media`).
+
+### 24. Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) (`ex24/`)
+- **Mô tả ngắn:** Bảng giá khoá học gồm 3 gói (**Starter**, **Pro**, **Team**) xếp trên lưới 3 cột cao bằng nhau bằng CSS thuần; gói **Pro** ở giữa nổi bật với viền chàm `2px solid #4f46e5`, `translateY(-10px)`, bóng màu `rgba(79, 70, 229, 0.22)` và quyền lợi `Bootstrap 6`.
+- **Kỹ thuật sử dụng:** CSS Grid (`repeat(3, 1fr)`), Flexbox dọc (`flex: 1` căn nút thẳng hàng đáy), `.plan.hot`, `transform: translateY(-10px)`, biến CSS (`:root`), `:focus-visible`, `prefers-reduced-motion` và Responsive (`@media` ≤ `768px`).
 
 ## Cấu trúc thư mục
 ```text
@@ -222,20 +250,84 @@ cse122-2551261016/
 │   │   └── script.js
 │   └── images/
 │       └── preview.png
-└── ex17/
+├── ex17/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── preview.png
+├── ex18/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── Diendien.jpg
+│       └── preview.png
+├── ex19/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── muine.jpg
+│       └── preview.png
+├── ex20/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── hoahong.gif
+│       └── preview.png
+├── ex21/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── LogoTT.gif
+│       ├── Nen_banner.jpg
+│       ├── Qcao01.gif
+│       ├── Qcao02.gif
+│       └── preview.png
+├── ex22/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── preview.png
+├── ex23/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-mekong.jpg
+│       ├── 6-phong-nha.jpg
+│       └── preview.png
+└── ex24/
     ├── README.md
     ├── index.html
     ├── css/
     │   └── style.css
-    ├── js/
-    │   └── script.js
     └── images/
         └── preview.png
 ```
 
 ## Cách chạy
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/Dng266/cse122-2551261016.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex17/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex24/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
@@ -297,6 +389,27 @@ cse122-2551261016/
 
 ### Giao diện Bài 17 — Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
 ![Demo Bài 17 - Kiểm tra dữ liệu biểu mẫu](ex17/images/preview.png)
+
+### Giao diện Bài 18 — Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột
+![Demo Bài 18 - Bông điên điển và Hương vị miền Nam](ex18/images/preview.png)
+
+### Giao diện Bài 19 — Trang địa danh “Mũi Né – Huyền bí và quyến rũ”
+![Demo Bài 19 - Mũi Né Huyền bí và quyến rũ](ex19/images/preview.png)
+
+### Giao diện Bài 20 — Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter
+![Demo Bài 20 - Phòng thí nghiệm hiệu ứng ảnh](ex20/images/preview.png)
+
+### Giao diện Bài 21 — Bố cục cổng thông tin 4 vùng với CSS Grid Areas
+![Demo Bài 21 - Cổng thông tin 4 vùng](ex21/images/preview.png)
+
+### Giao diện Bài 22 — Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
+![Demo Bài 22 - Chế độ Tối và Sáng](ex22/images/preview.png)
+
+### Giao diện Bài 23 — Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
+![Demo Bài 23 - Thư viện ảnh Hover Zoom](ex23/images/preview.png)
+
+### Giao diện Bài 24 — Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
+![Demo Bài 24 - Bảng giá khoá học 3 gói](ex24/images/preview.png)
 
 ## Tác giả
 - **Họ và tên:** Nguyễn Minh Dương
