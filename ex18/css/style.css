@@ -109,6 +109,19 @@ body {
   color: var(--color-green);
 }
 
+.specialties-list {
+  margin: 0;
+  padding-left: 20px;
+  columns: 2;
+  column-gap: 28px;
+}
+
+.specialties-list li {
+  margin-bottom: 8px;
+  font-size: 15px;
+  break-inside: avoid;
+}
+
 .page-footer {
   margin-top: 24px;
   padding-top: 14px;
@@ -116,4 +129,50 @@ body {
   text-align: center;
   font-size: 13px;
   color: var(--color-muted);
+}
+
+.page-footer p {
+  margin: 0;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-orange);
+  outline-offset: 2px;
+}
+
+@media (max-width: 720px) {
+  .page-wrapper {
+    padding: 22px 18px;
+  }
+
+  .article-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .specialties-list {
+    columns: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 14px 10px;
+  }
+
+  .page-header h1 {
+    font-size: 24px;
+  }
+
+  .specialties-box {
+    padding: 14px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto;
+    transition: none;
+  }
 }
