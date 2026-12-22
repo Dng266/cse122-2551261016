@@ -60,3 +60,15 @@ body {
   align-items: center;
   gap: 20px;
 }
+
+.image-stage {
+  width: 100%;
+  max-width: 480px;
+  background-color: var(--bg-stage);
+  border-radius: 12px;
+  padding: 28px 24px;
+  text-align: center;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  box-shadow: 0 16px 36px var(--shadow-stage);
+  overflow: hidden;
+}
