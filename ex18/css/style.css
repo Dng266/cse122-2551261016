@@ -94,3 +94,17 @@ body {
   border-radius: 8px;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
 }
+
+.specialties-box {
+  border: 2px solid var(--color-green);
+  background-color: var(--bg-aside);
+  border-radius: 10px;
+  padding: 18px 22px;
+}
+
+.specialties-box h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-style: italic;
+  color: var(--color-green);
+}
