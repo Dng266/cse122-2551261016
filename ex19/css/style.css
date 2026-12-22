@@ -35,3 +35,18 @@ body {
   padding: 28px 32px;
   box-shadow: 0 12px 30px var(--shadow-card);
 }
+
+.page-header {
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-gold);
+  text-shadow:
+    1px 1px 0 rgba(138, 102, 11, 0.45),
+    2px 3px 6px rgba(0, 0, 0, 0.18);
+}
