@@ -61,3 +61,11 @@ body {
 .destination-media {
   margin: 0;
 }
+
+.destination-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 10px 24px var(--shadow-image);
+}
