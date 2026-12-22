@@ -50,3 +50,10 @@ body {
     1px 1px 0 rgba(138, 102, 11, 0.45),
     2px 3px 6px rgba(0, 0, 0, 0.18);
 }
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+  align-items: start;
+}
