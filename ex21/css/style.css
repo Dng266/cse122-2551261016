@@ -96,3 +96,7 @@ body {
   outline: 2px solid #ffe58f;
   outline-offset: -2px;
 }
+
+.portal-main {
+    padding: 18px 16px;
+  }
