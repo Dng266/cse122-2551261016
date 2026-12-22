@@ -57,3 +57,7 @@ body {
   gap: 24px;
   align-items: start;
 }
+
+.destination-media {
+  margin: 0;
+}
