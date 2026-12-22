@@ -31,3 +31,30 @@ body {
     "banner banner banner"
     "menu main ads";
 }
+
+.portal-banner {
+  grid-area: banner;
+  background-color: var(--color-red-primary);
+  background-image: url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+  color: var(--color-white);
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.portal-banner img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+}
+
+.portal-banner h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
