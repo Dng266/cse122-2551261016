@@ -63,3 +63,22 @@ body {
   align-items: start;
   margin-bottom: 26px;
 }
+
+.article-text p {
+  margin: 0 0 14px;
+  font-size: 15.5px;
+  text-align: justify;
+}
+
+.article-text p:last-child {
+  margin-bottom: 0;
+}
+
+.article-text p:first-of-type::first-letter {
+  color: var(--color-orange);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 0.9;
+  float: left;
+  margin: 4px 8px 0 0;
+}
