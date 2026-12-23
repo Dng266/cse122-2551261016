@@ -1,0 +1,9 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
