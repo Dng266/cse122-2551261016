@@ -1,3 +1,35 @@
 html {
   scroll-behavior: smooth;
 }
+
+.sidebar {
+  width: 230px;
+  flex-shrink: 0;
+}
+
+.progress {
+  --bs-progress-height: 6px;
+}
+
+.sidebar .nav-link:focus-visible,
+main button:focus-visible {
+  outline: 2px solid #0d6efd;
+  outline-offset: 2px;
+}
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
