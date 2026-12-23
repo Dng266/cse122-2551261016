@@ -1,3 +1,15 @@
 .club-card {
   max-width: 720px;
 }
+
+.club-card :focus-visible {
+  outline: 2px solid #198754;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
