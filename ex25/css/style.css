@@ -7,3 +7,21 @@ html {
   object-fit: cover;
   display: block;
 }
+
+.hero-banner :focus-visible,
+.card a:focus-visible,
+.navbar :focus-visible {
+  outline: 2px solid #0d6efd;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
