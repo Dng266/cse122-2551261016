@@ -1,3 +1,28 @@
 .container {
   max-width: 900px;
 }
+
+.carousel-image {
+  height: 360px;
+  object-fit: cover;
+}
+
+.carousel button:focus-visible,
+.nav-pills .nav-link:focus-visible {
+  outline: 2px solid #0d6efd;
+  outline-offset: 2px;
+}
+
+@media (max-width: 576px) {
+  .carousel-image {
+    height: 260px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
